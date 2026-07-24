@@ -1,6 +1,6 @@
 Work In Progress! Please Be patient!
 
- |Tutorials| 
+Tutorials
 ---
 # How to add a Character
 
