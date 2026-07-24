@@ -2,7 +2,7 @@ Welcome to the LuaSlice wiki!!
 ---
 Here you can see the LuaSlices Lua API (Not Psych, p-slice), and Tutorials (WIP)!
 
-Frequently asked questions
+# Frequently asked questions
 Q: Is this like Psych Engine/P-slice API?
 A: No, this is LuaSlice. The API is built off the games code.
 
