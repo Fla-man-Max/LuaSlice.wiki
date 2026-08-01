@@ -7,7 +7,7 @@ Here you can see the LuaSlices Lua API (Not Psych, p-slice), and Tutorials (WIP)
 # Q: Is this like Psych Engine/P-slice Lua API?
  A: No, this is LuaSlice. The Lua API is built off the games code.
 
-# Q: Dose this mean I can use Psych Engine/P-slice Scripts?
+# Q: Dose this mean I can use Psych Engine/P-slice Scripts/Mods?
  A: No. . . This is Base game FNF with Lua API built for the games code.
 
 # Q: Dose this Engine still use Haxe?
