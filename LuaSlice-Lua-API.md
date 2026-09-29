@@ -1,4 +1,4 @@
-## Native scripting update (V0.1.0) — 2026-09-28
+## Native scripting update (V0.1.0) - 2026-09-28
 
 Windows and Android use LuaJIT through `hxluajit` and `hxluajit-wrapper`. The old/raw API, Psych-style aliases, and LuaSlice helpers remain supported. Helpers do not require a new language or rewritten scripts. `.lua` stays isolated, `.luag` keeps its shared environment, and the separate Psych `.luap`/`.luapg` loader keeps its existing rules. NxScript is unchanged.
 
